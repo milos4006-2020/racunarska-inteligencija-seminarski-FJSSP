@@ -1,0 +1,6 @@
+ft06: opt=55  best=59 (+7.3%)  mean=59.0 (+7.3%)  std=0.0  t=1.01s
+ft06: ISCRPNO (720 perm) best kodiranja = 59
+ft10: opt=930  best=1212 (+30.3%)  mean=1213.0 (+30.4%)  std=3.2  t=4.83s
+la01: opt=666  best=724 (+8.7%)  mean=724.0 (+8.7%)  std=0.0  t=1.35s
+la02: opt=655  best=758 (+15.7%)  mean=760.3 (+16.1%)  std=7.3  t=1.34s
+la06: opt=926  best=927 (+0.1%)  mean=927.0 (+0.1%)  std=0.0  t=1.91s

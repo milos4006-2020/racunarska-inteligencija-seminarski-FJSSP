@@ -1,0 +1,50 @@
+{"kljuc": "f|ga|20|0", "spec": {"vrsta": "ga", "inst_ime": "N20", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 0}, "makespan": 2184, "vreme": 4.651011086003564}
+{"kljuc": "f|rs|20|0", "spec": {"vrsta": "rs", "inst_ime": "N20", "budzet": 30000, "seed": 0}, "makespan": 2238, "vreme": 4.6624598350026645}
+{"kljuc": "f|ga|20|1", "spec": {"vrsta": "ga", "inst_ime": "N20", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 1}, "makespan": 2195, "vreme": 4.67408116900333}
+{"kljuc": "f|rs|20|1", "spec": {"vrsta": "rs", "inst_ime": "N20", "budzet": 30000, "seed": 1}, "makespan": 2239, "vreme": 4.669500418996904}
+{"kljuc": "f|ga|20|2", "spec": {"vrsta": "ga", "inst_ime": "N20", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 2}, "makespan": 2195, "vreme": 4.6789162939967355}
+{"kljuc": "f|rs|20|2", "spec": {"vrsta": "rs", "inst_ime": "N20", "budzet": 30000, "seed": 2}, "makespan": 2170, "vreme": 4.6823362940049265}
+{"kljuc": "f|ga|20|3", "spec": {"vrsta": "ga", "inst_ime": "N20", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 3}, "makespan": 2131, "vreme": 4.726052335005079}
+{"kljuc": "f|rs|20|3", "spec": {"vrsta": "rs", "inst_ime": "N20", "budzet": 30000, "seed": 3}, "makespan": 2244, "vreme": 4.717971377001959}
+{"kljuc": "f|ga|20|4", "spec": {"vrsta": "ga", "inst_ime": "N20", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 4}, "makespan": 2196, "vreme": 4.652343501998985}
+{"kljuc": "f|rs|20|4", "spec": {"vrsta": "rs", "inst_ime": "N20", "budzet": 30000, "seed": 4}, "makespan": 2238, "vreme": 4.686464252001315}
+{"kljuc": "f|ga|30|0", "spec": {"vrsta": "ga", "inst_ime": "N30", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 0}, "makespan": 3084, "vreme": 6.926717002999794}
+{"kljuc": "f|rs|30|0", "spec": {"vrsta": "rs", "inst_ime": "N30", "budzet": 30000, "seed": 0}, "makespan": 3180, "vreme": 6.892896378994919}
+{"kljuc": "f|ga|30|1", "spec": {"vrsta": "ga", "inst_ime": "N30", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 1}, "makespan": 3077, "vreme": 6.94607579500007}
+{"kljuc": "f|rs|30|1", "spec": {"vrsta": "rs", "inst_ime": "N30", "budzet": 30000, "seed": 1}, "makespan": 3155, "vreme": 6.932412545000261}
+{"kljuc": "f|ga|30|2", "spec": {"vrsta": "ga", "inst_ime": "N30", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 2}, "makespan": 3077, "vreme": 6.949114044997259}
+{"kljuc": "f|rs|30|2", "spec": {"vrsta": "rs", "inst_ime": "N30", "budzet": 30000, "seed": 2}, "makespan": 3165, "vreme": 6.936044920003042}
+{"kljuc": "f|ga|30|3", "spec": {"vrsta": "ga", "inst_ime": "N30", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 3}, "makespan": 3082, "vreme": 6.829784460998781}
+{"kljuc": "f|rs|30|3", "spec": {"vrsta": "rs", "inst_ime": "N30", "budzet": 30000, "seed": 3}, "makespan": 3189, "vreme": 6.82214412799658}
+{"kljuc": "f|ga|30|4", "spec": {"vrsta": "ga", "inst_ime": "N30", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 4}, "makespan": 3095, "vreme": 6.8705551700040814}
+{"kljuc": "f|rs|30|4", "spec": {"vrsta": "rs", "inst_ime": "N30", "budzet": 30000, "seed": 4}, "makespan": 3197, "vreme": 6.8432008780000615}
+{"kljuc": "f|ga|50|0", "spec": {"vrsta": "ga", "inst_ime": "N50", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 0}, "makespan": 4687, "vreme": 11.587883339001564}
+{"kljuc": "f|rs|50|0", "spec": {"vrsta": "rs", "inst_ime": "N50", "budzet": 30000, "seed": 0}, "makespan": 4687, "vreme": 11.552858964001643}
+{"kljuc": "f|ga|50|1", "spec": {"vrsta": "ga", "inst_ime": "N50", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 1}, "makespan": 4687, "vreme": 11.678643589002604}
+{"kljuc": "f|rs|50|1", "spec": {"vrsta": "rs", "inst_ime": "N50", "budzet": 30000, "seed": 1}, "makespan": 4687, "vreme": 11.65715933899628}
+{"kljuc": "f|ga|50|2", "spec": {"vrsta": "ga", "inst_ime": "N50", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 2}, "makespan": 4687, "vreme": 11.661365297004522}
+{"kljuc": "f|rs|50|2", "spec": {"vrsta": "rs", "inst_ime": "N50", "budzet": 30000, "seed": 2}, "makespan": 4687, "vreme": 11.507609255000716}
+{"kljuc": "f|ga|50|3", "spec": {"vrsta": "ga", "inst_ime": "N50", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 3}, "makespan": 4687, "vreme": 11.660508922002919}
+{"kljuc": "f|rs|50|3", "spec": {"vrsta": "rs", "inst_ime": "N50", "budzet": 30000, "seed": 3}, "makespan": 4687, "vreme": 11.534727504993498}
+{"kljuc": "f|ga|50|4", "spec": {"vrsta": "ga", "inst_ime": "N50", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 4}, "makespan": 4687, "vreme": 11.453632755998115}
+{"kljuc": "f|rs|50|4", "spec": {"vrsta": "rs", "inst_ime": "N50", "budzet": 30000, "seed": 4}, "makespan": 4687, "vreme": 11.38408963099937}
+{"kljuc": "f|ga|75|0", "spec": {"vrsta": "ga", "inst_ime": "N75", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 0}, "makespan": 6482, "vreme": 17.192563883996627}
+{"kljuc": "f|rs|75|0", "spec": {"vrsta": "rs", "inst_ime": "N75", "budzet": 30000, "seed": 0}, "makespan": 6719, "vreme": 17.14223579999816}
+{"kljuc": "f|ga|75|1", "spec": {"vrsta": "ga", "inst_ime": "N75", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 1}, "makespan": 6478, "vreme": 17.977483258000575}
+{"kljuc": "f|rs|75|1", "spec": {"vrsta": "rs", "inst_ime": "N75", "budzet": 30000, "seed": 1}, "makespan": 6705, "vreme": 17.563092841999605}
+{"kljuc": "f|ga|75|2", "spec": {"vrsta": "ga", "inst_ime": "N75", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 2}, "makespan": 6493, "vreme": 17.916587882995373}
+{"kljuc": "f|rs|75|2", "spec": {"vrsta": "rs", "inst_ime": "N75", "budzet": 30000, "seed": 2}, "makespan": 6674, "vreme": 17.48671629999444}
+{"kljuc": "f|ga|75|3", "spec": {"vrsta": "ga", "inst_ime": "N75", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 3}, "makespan": 6470, "vreme": 17.596967425000912}
+{"kljuc": "f|rs|75|3", "spec": {"vrsta": "rs", "inst_ime": "N75", "budzet": 30000, "seed": 3}, "makespan": 6698, "vreme": 17.36858134099748}
+{"kljuc": "f|ga|75|4", "spec": {"vrsta": "ga", "inst_ime": "N75", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 4}, "makespan": 6478, "vreme": 17.817722758001764}
+{"kljuc": "f|rs|75|4", "spec": {"vrsta": "rs", "inst_ime": "N75", "budzet": 30000, "seed": 4}, "makespan": 6609, "vreme": 17.540121632999217}
+{"kljuc": "f|ga|100|0", "spec": {"vrsta": "ga", "inst_ime": "N100", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 0}, "makespan": 8069, "vreme": 23.870393386001524}
+{"kljuc": "f|rs|100|0", "spec": {"vrsta": "rs", "inst_ime": "N100", "budzet": 30000, "seed": 0}, "makespan": 8069, "vreme": 23.40257209399715}
+{"kljuc": "f|ga|100|1", "spec": {"vrsta": "ga", "inst_ime": "N100", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 1}, "makespan": 8069, "vreme": 23.860122969999793}
+{"kljuc": "f|rs|100|1", "spec": {"vrsta": "rs", "inst_ime": "N100", "budzet": 30000, "seed": 1}, "makespan": 8069, "vreme": 23.46426530300232}
+{"kljuc": "f|ga|100|2", "spec": {"vrsta": "ga", "inst_ime": "N100", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 2}, "makespan": 8069, "vreme": 23.730946802999824}
+{"kljuc": "f|rs|100|2", "spec": {"vrsta": "rs", "inst_ime": "N100", "budzet": 30000, "seed": 2}, "makespan": 8069, "vreme": 23.208281885999895}
+{"kljuc": "f|ga|100|3", "spec": {"vrsta": "ga", "inst_ime": "N100", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 3}, "makespan": 8069, "vreme": 23.642762843999662}
+{"kljuc": "f|rs|100|3", "spec": {"vrsta": "rs", "inst_ime": "N100", "budzet": 30000, "seed": 3}, "makespan": 8069, "vreme": 23.060529802998644}
+{"kljuc": "f|ga|100|4", "spec": {"vrsta": "ga", "inst_ime": "N100", "pop": 30, "gen": 1000, "pc": 0.85, "pm": 0.12, "ne": 1, "ts": 2, "seed": 4}, "makespan": 8069, "vreme": 23.27752701099962}
+{"kljuc": "f|rs|100|4", "spec": {"vrsta": "rs", "inst_ime": "N100", "budzet": 30000, "seed": 4}, "makespan": 8069, "vreme": 22.664054553002643}

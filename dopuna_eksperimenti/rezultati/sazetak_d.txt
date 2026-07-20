@@ -1,0 +1,12 @@
+I12  ox+insert     best=  1127  mean=   1127.0  std=    0.0  worst=  1127
+I12  ox+inverzija  best=  1127  mean=   1127.0  std=    0.0  worst=  1127
+I12  ox+swap       best=  1127  mean=   1127.0  std=    0.0  worst=  1127
+I12 pmx+insert     best=  1127  mean=   1127.0  std=    0.0  worst=  1127
+I12 pmx+inverzija  best=  1127  mean=   1127.0  std=    0.0  worst=  1127
+I12 pmx+swap       best=  1127  mean=   1127.0  std=    0.0  worst=  1127
+I50  ox+insert     best=  4506  mean=   4583.3  std=   48.7  worst=  4695
+I50  ox+inverzija  best=  4625  mean=   4675.8  std=   34.3  worst=  4739
+I50  ox+swap       best=  4560  mean=   4602.0  std=   28.7  worst=  4654
+I50 pmx+insert     best=  4462  mean=   4585.3  std=   49.8  worst=  4657
+I50 pmx+inverzija  best=  4613  mean=   4673.0  std=   32.9  worst=  4707
+I50 pmx+swap       best=  4543  mean=   4614.5  std=   41.3  worst=  4662

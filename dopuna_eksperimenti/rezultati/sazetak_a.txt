@@ -1,0 +1,12 @@
+I12 pop=  5 gen= 6000  best=  1127  mean=   1127.0  std=    0.0  worst=  1127  t=1.31s
+I12 pop= 10 gen= 3000  best=  1127  mean=   1127.0  std=    0.0  worst=  1127  t=1.31s
+I12 pop= 20 gen= 1500  best=  1127  mean=   1127.0  std=    0.0  worst=  1127  t=1.31s
+I12 pop= 30 gen= 1000  best=  1127  mean=   1127.0  std=    0.0  worst=  1127  t=1.30s
+I12 pop= 50 gen=  600  best=  1127  mean=   1127.0  std=    0.0  worst=  1127  t=1.34s
+I12 pop=100 gen=  300  best=  1127  mean=   1127.0  std=    0.0  worst=  1127  t=1.33s
+I50 pop=  5 gen= 3000  best=  4584  mean=   4620.3  std=   28.7  worst=  4668  t=5.75s
+I50 pop= 10 gen= 1500  best=  4550  mean=   4615.7  std=   56.0  worst=  4696  t=5.75s
+I50 pop= 20 gen=  750  best=  4568  mean=   4609.2  std=   40.7  worst=  4693  t=5.73s
+I50 pop= 30 gen=  500  best=  4560  mean=   4602.0  std=   28.7  worst=  4654  t=5.82s
+I50 pop= 50 gen=  300  best=  4537  mean=   4591.9  std=   35.3  worst=  4645  t=5.82s
+I50 pop=100 gen=  150  best=  4504  mean=   4570.7  std=   40.3  worst=  4627  t=5.78s

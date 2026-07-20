@@ -1,0 +1,12 @@
+t_size=2 n_elite=0  best=  4574  mean=   4612.8  std=   35.9  worst=  4687
+t_size=2 n_elite=1  best=  4560  mean=   4602.0  std=   28.7  worst=  4654
+t_size=2 n_elite=3  best=  4539  mean=   4606.5  std=   32.9  worst=  4645
+t_size=3 n_elite=0  best=  4562  mean=   4609.7  std=   36.0  worst=  4685
+t_size=3 n_elite=1  best=  4552  mean=   4600.2  std=   39.1  worst=  4664
+t_size=3 n_elite=3  best=  4541  mean=   4629.7  std=   51.9  worst=  4707
+t_size=5 n_elite=0  best=  4557  mean=   4607.8  std=   42.7  worst=  4691
+t_size=5 n_elite=1  best=  4522  mean=   4635.7  std=   58.6  worst=  4724
+t_size=5 n_elite=3  best=  4554  mean=   4616.8  std=   43.4  worst=  4695
+t_size=8 n_elite=0  best=  4528  mean=   4618.9  std=   56.0  worst=  4695
+t_size=8 n_elite=1  best=  4521  mean=   4596.0  std=   38.2  worst=  4648
+t_size=8 n_elite=3  best=  4538  mean=   4607.1  std=   36.4  worst=  4653

@@ -1,0 +1,16 @@
+pc=0.60 pm=0.05  best=  4487  mean=   4628.5  std=   67.5  worst=  4724
+pc=0.60 pm=0.12  best=  4541  mean=   4601.3  std=   30.5  worst=  4639
+pc=0.60 pm=0.20  best=  4535  mean=   4588.1  std=   46.7  worst=  4695
+pc=0.60 pm=0.40  best=  4486  mean=   4561.0  std=   49.3  worst=  4654
+pc=0.70 pm=0.05  best=  4600  mean=   4657.7  std=   51.2  worst=  4765
+pc=0.70 pm=0.12  best=  4548  mean=   4602.2  std=   35.6  worst=  4658
+pc=0.70 pm=0.20  best=  4504  mean=   4585.4  std=   43.6  worst=  4649
+pc=0.70 pm=0.40  best=  4490  mean=   4570.5  std=   43.1  worst=  4621
+pc=0.85 pm=0.05  best=  4567  mean=   4642.9  std=   46.7  worst=  4701
+pc=0.85 pm=0.12  best=  4560  mean=   4602.0  std=   28.7  worst=  4654
+pc=0.85 pm=0.20  best=  4558  mean=   4593.8  std=   24.0  worst=  4629
+pc=0.85 pm=0.40  best=  4506  mean=   4573.4  std=   35.7  worst=  4627
+pc=0.95 pm=0.05  best=  4574  mean=   4631.8  std=   43.7  worst=  4695
+pc=0.95 pm=0.12  best=  4576  mean=   4614.9  std=   31.0  worst=  4668
+pc=0.95 pm=0.20  best=  4541  mean=   4600.3  std=   44.1  worst=  4660
+pc=0.95 pm=0.40  best=  4446  mean=   4572.6  std=   56.0  worst=  4627

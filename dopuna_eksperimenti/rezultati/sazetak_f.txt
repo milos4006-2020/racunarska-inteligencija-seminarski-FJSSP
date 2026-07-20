@@ -1,0 +1,10 @@
+n= 20 ga  best=  2131  mean=   2180.2  std=   27.9  worst=  2196  t=4.68s
+n= 20 rs  best=  2170  mean=   2225.8  std=   31.3  worst=  2244  t=4.68s
+n= 30 ga  best=  3077  mean=   3083.0  std=    7.4  worst=  3095  t=6.90s
+n= 30 rs  best=  3155  mean=   3177.2  std=   17.2  worst=  3197  t=6.89s
+n= 50 ga  best=  4687  mean=   4687.0  std=    0.0  worst=  4687  t=11.61s
+n= 50 rs  best=  4687  mean=   4687.0  std=    0.0  worst=  4687  t=11.53s
+n= 75 ga  best=  6470  mean=   6480.2  std=    8.4  worst=  6493  t=17.70s
+n= 75 rs  best=  6609  mean=   6681.0  std=   43.4  worst=  6719  t=17.42s
+n=100 ga  best=  8069  mean=   8069.0  std=    0.0  worst=  8069  t=23.68s
+n=100 rs  best=  8069  mean=   8069.0  std=    0.0  worst=  8069  t=23.16s
